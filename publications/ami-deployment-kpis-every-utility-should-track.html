@@ -117,187 +117,412 @@
 
         <article>
 
-<section class="article-header">
-    <div class="article-category">Smart Metering &amp; AMI</div>
 
-    <h1>AMI Deployment KPIs Every Utility Should Track</h1>
+<div class="article-category">Smart Metering &amp; AMI</div>
 
-    <p class="article-subtitle">
-        How utilities can measure smart metering deployment performance across installation, connectivity, data quality, device reliability and operational outcomes.
-    </p>
+<h1>AMI Deployment KPIs Every Utility Should Track</h1>
 
-    <img
-        src="/publications/images/ami-deployment-kpis-every-utility-should-track.jpg"
-        alt="AMI deployment KPI framework connecting installation progress, communication performance, data quality and operational outcomes"
-        class="article-hero-image">
+<p class="article-subtitle">
+    How utilities can measure smart metering deployment performance across installation, connectivity, data quality, device reliability and operational outcomes.
+</p>
 
-    <div class="article-meta">
-        <span>By Vincent Wong Yew Hon</span>
-        <span>26 November 2026</span>
-    </div>
-</section>
+<a href="https://medium.com/@smartinfra.insights/ami-deployment-kpis-every-utility-should-track-552a0dbaaae8" target="_blank" rel="noopener noreferrer">
+    <img src="/publications/images/ami-deployment-kpis-every-utility-should-track.jpg"
+         alt="AMI deployment KPI framework connecting deployment progress, technical performance and operational outcomes">
+</a>
 
-<section class="article-content">
+<p class="article-meta">By Vincent Wong Yew Hon · 25 November 2026</p>
 
-    <p>
-        Advanced Metering Infrastructure (AMI) projects generate considerable
-        technical and operational information. From meter installation and
-        communication performance to reading availability and data quality,
-        utilities have access to more performance indicators than ever before.
-    </p>
+<h2>Introduction</h2>
 
-    <p>
-        However, having access to these measurements does not automatically
-        mean a utility understands whether its AMI programme is performing
-        well. A useful KPI framework must measure more than installation
-        progress or communication success. It should cover the complete
-        lifecycle of deployment, system operation and business value.
-    </p>
+<p>
+Advanced Metering Infrastructure (AMI) projects generate a considerable amount of technical and operational information. From meter installation and communication performance to reading availability and data quality, utilities have access to more performance indicators than ever before.
+</p>
 
-    <h2>1. Deployment and Commissioning KPIs</h2>
-    <p>
-        Measure installation completion, commissioning success, first-time
-        installation success, device registration and deployment schedule
-        adherence. Physical installation should not be confused with an
-        operationally accepted meter.
-    </p>
+<p>
+However, having access to these measurements does not automatically mean a utility understands whether its AMI programme is performing well.
+</p>
 
-    <h2>2. Communication Performance KPIs</h2>
-    <p>
-        Monitor communication success, scheduled reading availability,
-        recovery time, device communication availability and repeated
-        communication failures. Evaluate performance under actual field
-        conditions, not just network signal indicators.
-    </p>
+<p>
+A project may report that most of its meters have been installed, but how many are fully commissioned and transmitting usable readings? A communication success rate may appear satisfactory, but how quickly are failed devices recovering? An MDMS may receive millions of readings, but how many are valid, complete and available for operational use?
+</p>
 
-    <h2>3. Data Quality and Reading Availability KPIs</h2>
-    <p>
-        Track valid readings, expected reading completeness, missing and
-        duplicate records, data exceptions and processing latency. Distinguish
-        delayed readings from missing or invalid information.
-    </p>
+<p>
+These questions highlight an important distinction between measuring project progress and measuring AMI performance.
+</p>
 
-    <h2>4. Device Health and Battery Performance KPIs</h2>
-    <p>
-        Monitor device availability, battery status, low-battery alerts,
-        unexpected failures, firmware faults and remote configuration
-        success. Battery performance should be evaluated over the device
-        lifecycle.
-    </p>
+<p>
+A useful KPI framework should cover the complete lifecycle of an AMI deployment, from installation and commissioning to ongoing system operation and business value.
+</p>
 
-    <h2>5. Operational Efficiency KPIs</h2>
-    <p>
-        Evaluate manual meter-reading reduction, field visit frequency,
-        repeat visits, exception resolution time, remote operation success
-        and maintenance response time. Compare results against a defined
-        pre-deployment baseline.
-    </p>
+<p>
+This article explores seven KPI categories that utilities should consider when planning, deploying and managing AMI programmes, particularly in smart water metering environments.
+</p>
 
-    <h2>6. Customer Service and Billing KPIs</h2>
-    <p>
-        Consider estimated billing reduction, billing-related complaints,
-        billing data availability, customer enquiry resolution and access
-        to consumption information.
-    </p>
+<h2>1. Deployment and Commissioning KPIs</h2>
 
-    <h2>7. Business Value and Return on Investment KPIs</h2>
-    <p>
-        Measure cost per active meter, operating cost changes, manual reading
-        savings, maintenance costs and realized benefits against the original
-        business case. Identified opportunities should not be confused with
-        verified financial outcomes.
-    </p>
+<p>
+The first group of KPIs measures whether the AMI infrastructure is being deployed according to plan.
+</p>
 
-    <h2>8. Building a Practical AMI KPI Framework</h2>
-    <p>
-        Establish consistent definitions, measurement scope, baselines,
-        targets, accountable owners and reporting methods. Monitor both
-        leading indicators and lagging outcomes, and connect KPI reporting
-        to operational action.
-    </p>
+<p>
+Installation progress is an important project indicator, but it should not be treated as the only measure of deployment success. A meter that has been physically installed may not necessarily be correctly configured, registered on the communication network or integrated into the utility's AMI platform.
+</p>
 
-    <h2>9. Avoiding Common KPI Measurement Mistakes</h2>
-    <p>
-        Avoid relying solely on installation progress, combining different
-        failure categories, reporting averages without investigating
-        exceptions, setting arbitrary targets and confusing technical
-        performance with business value.
-    </p>
+<p>Useful indicators include:</p>
 
-    <h2>Conclusion</h2>
-    <p>
-        A successful AMI programme should not be measured only by the number
-        of meters installed or readings collected. It should be measured by
-        system reliability, data usefulness and the measurable value it
-        creates for the utility.
-    </p>
+<ul>
+    <li><strong>Installation completion rate:</strong> Percentage of planned meters physically installed.</li>
+    <li><strong>Commissioning success rate:</strong> Percentage of installed meters that have passed defined commissioning checks.</li>
+    <li><strong>First-time installation success:</strong> Percentage of installations completed without requiring a repeat visit.</li>
+    <li><strong>Device registration success rate:</strong> Percentage of devices successfully registered and recognized by the AMI systems.</li>
+    <li><strong>Installation defect rate:</strong> Percentage of installations requiring corrective work.</li>
+    <li><strong>Deployment schedule adherence:</strong> Actual installation and commissioning progress compared with the approved schedule.</li>
+</ul>
 
-</section>
+<p>
+For example, a project may report 10,000 meters installed against a target of 12,000. However, if only 8,500 have completed commissioning, the operational deployment position is different from the physical installation figure.
+</p>
 
-          
-            <!-- =================================================
-                 FULL ARTICLE ON MEDIUM
-                 ================================================= -->
+<p>
+A useful reporting approach is to show both installed and commissioned quantities.
+</p>
 
+<p><strong>Key consideration:</strong> Define what constitutes a completed installation and a commissioned device before reporting deployment progress. Otherwise, different project teams and suppliers may report inconsistent figures.</p>
 
-<div class="medium-cta">
-    <p>
-        This landing page provides an overview of the article.
-        Read the complete discussion on Medium for the detailed KPI
-        framework and practical considerations.
-    </p>
+<h2>2. Communication Performance KPIs</h2>
 
-    <a href="https://medium.com/@smartinfra.insights/ami-deployment-kpis-every-utility-should-track-552a0dbaaae8"
-       target="_blank"
-       rel="noopener noreferrer">
-        Read the Full Article on Medium →
-    </a>
-</div>
+<p>
+Communication performance is one of the most visible aspects of AMI operation.
+</p>
 
-          
-            <!-- =================================================
-                 RELATED ARTICLES
-                 ================================================= -->
+<p>
+Smart meters may use NB-IoT, LTE-M, LoRaWAN, Wireless M-Bus, sub-GHz RF or other communication technologies. Regardless of the selected technology, utilities need to understand whether devices can communicate reliably under actual deployment conditions.
+</p>
 
-<section class="related-articles">
-    <h2>Related Smart Metering Topics</h2>
+<p>
+A network signal indicator alone is insufficient. A device may have adequate signal strength but still experience unsuccessful transmissions, network interruptions or delayed data delivery.
+</p>
 
-    <ul>
-        <li>
-            <a href="/publications/digital-transformation-lessons-from-utility-ami-projects.html">
-                Digital Transformation Lessons from Utility AMI Projects
-            </a>
-        </li>
-        <li>
-            <a href="/publications/building-a-utility-data-strategy-turning-information-into-better-decisions.html">
-                Building a Utility Data Strategy: Turning Information into Better Decisions
-            </a>
-        </li>
-        <li>
-            <a href="/publications/selecting-the-right-communication-technology-for-smart-metering.html">
-                Selecting the Right Communication Technology for Smart Metering
-            </a>
-        </li>
-    </ul>
-</section>
+<p>Useful communication KPIs include:</p>
+
+<ul>
+    <li><strong>Communication success rate:</strong> Percentage of expected communication attempts completed successfully within the defined period.</li>
+    <li><strong>Scheduled reading success rate:</strong> Percentage of scheduled meter readings received within the specified reading window.</li>
+    <li><strong>Communication recovery time:</strong> Time taken for a device to resume successful communication after a detected failure.</li>
+    <li><strong>Device communication availability:</strong> Percentage of the measurement period during which a device meets defined communication availability criteria.</li>
+    <li><strong>Communication failure rate:</strong> Percentage of expected communication transactions that fail.</li>
+    <li><strong>Repeated communication failure rate:</strong> Percentage of devices experiencing repeated failures within a defined period.</li>
+</ul>
+
+<p>
+One important distinction is between communication attempts and scheduled reading success. A meter may make several transmission attempts before successfully delivering a reading. Reporting only successful final readings may overlook repeated retries, additional energy consumption and network inefficiency.
+</p>
+
+<p>
+For battery-powered meters, this distinction is particularly important because repeated communication attempts can affect long-term battery performance.
+</p>
+
+<p>
+Utilities should also analyze communication performance by geographical area, meter model, installation environment and communication technology. An overall success rate may hide poor performance in particular locations.
+</p>
+
+<p><strong>Key consideration:</strong> Measure communication reliability at the application level, not only through network signal indicators. The important question is whether the expected information reaches the utility system within the required timeframe.</p>
+
+<h2>3. Data Quality and Reading Availability KPIs</h2>
+
+<p>
+Successful communication does not guarantee that the information received is accurate, complete or suitable for operational use.
+</p>
+
+<p>
+An AMI platform may receive a reading successfully, but the reading could be duplicated, incorrectly timestamped, outside an expected range or inconsistent with previous records.
+</p>
+
+<p>Useful indicators include:</p>
+
+<ul>
+    <li><strong>Valid reading rate:</strong> Percentage of received readings that pass defined data validation rules.</li>
+    <li><strong>Expected reading completeness:</strong> Percentage of expected readings received within the required reporting period.</li>
+    <li><strong>Missing reading rate:</strong> Percentage of expected readings not received within the defined period.</li>
+    <li><strong>Duplicate reading rate:</strong> Percentage of received records identified as duplicates.</li>
+    <li><strong>Data exception rate:</strong> Percentage of readings flagged for investigation.</li>
+    <li><strong>Data processing latency:</strong> Time taken for received readings to become available in the intended downstream system.</li>
+    <li><strong>Data correction rate:</strong> Percentage of records requiring correction or manual intervention before use.</li>
+</ul>
+
+<p>
+For example, a utility may expect one reading per meter per day. If 100,000 meters are expected to provide daily readings and only 94,000 arrive within the defined reporting window, the reading completeness rate is 94%.
+</p>
+
+<p>
+However, this does not necessarily mean that the remaining 6,000 meters have failed. Some readings may arrive late, while others may be missing because of communication interruptions, device issues or system processing delays.
+</p>
+
+<p>
+The utility should therefore distinguish between missing readings, delayed readings and invalid readings.
+</p>
+
+<p><strong>Key consideration:</strong> Establish clear data quality rules and reporting windows. A reading that arrives late may still be useful for some operational purposes, but it should not automatically count as successful against a time-sensitive reporting requirement.</p>
+
+<h2>4. Device Health and Battery Performance KPIs</h2>
+
+<p>
+Smart meters are long-life field devices. Their performance must be monitored over several years, often across diverse environmental and installation conditions.
+</p>
+
+<p>
+For battery-powered water meters, battery performance is particularly important because device replacement can create significant operational costs.
+</p>
+
+<p>
+Battery life should not be assessed solely through the manufacturer's nominal battery specification. Actual performance depends on the complete device design and operating conditions, including communication frequency, transmission power, retry behaviour, sensor operation, processing activity, temperature and battery characteristics.
+</p>
+
+<p>Useful device health KPIs include:</p>
+
+<ul>
+    <li><strong>Device availability:</strong> Percentage of deployed devices meeting defined operational availability criteria.</li>
+    <li><strong>Battery status distribution:</strong> Number and percentage of devices grouped by battery status or remaining-life estimate.</li>
+    <li><strong>Low-battery alert rate:</strong> Percentage of devices reporting battery status below a defined threshold.</li>
+    <li><strong>Unexpected device failure rate:</strong> Percentage of deployed devices experiencing confirmed hardware or firmware failures.</li>
+    <li><strong>Firmware fault rate:</strong> Number of devices experiencing defined firmware-related faults.</li>
+    <li><strong>Device reset frequency:</strong> Frequency of unexpected resets or watchdog recovery events.</li>
+    <li><strong>Remote configuration success rate:</strong> Percentage of supported remote configuration operations completed successfully.</li>
+</ul>
+
+<p>
+Battery status should be interpreted carefully. Different manufacturers may use different estimation methods, and a reported battery percentage does not necessarily represent the same remaining operating life across different device models.
+</p>
+
+<p>
+Utilities should establish consistent monitoring criteria and, where possible, compare battery trends against actual field performance.
+</p>
+
+<p>
+A sudden increase in low-battery alerts across a particular meter model or deployment area may indicate a design, configuration or operating-condition issue.
+</p>
+
+<p><strong>Key consideration:</strong> Monitor battery and device health as lifecycle indicators, not just isolated maintenance alerts. Early identification of abnormal trends can help utilities plan interventions before widespread device failures occur.</p>
+
+<h2>5. Operational Efficiency KPIs</h2>
+
+<p>
+One of the main reasons utilities invest in AMI is to improve operational efficiency.
+</p>
+
+<p>
+Connected metering can reduce dependence on manual meter reading and provide information that supports more effective field operations. However, the expected improvements should be measured rather than assumed.
+</p>
+
+<p>Useful operational indicators include:</p>
+
+<ul>
+    <li><strong>Manual meter-reading reduction:</strong> Reduction in manual meter-reading activities compared with the established baseline.</li>
+    <li><strong>Field visit frequency:</strong> Number of field visits required per defined number of deployed meters.</li>
+    <li><strong>Repeat visit rate:</strong> Percentage of field activities requiring a second visit to resolve the same issue.</li>
+    <li><strong>Exception resolution time:</strong> Average or median time required to investigate and close identified AMI exceptions.</li>
+    <li><strong>Remote operation success rate:</strong> Percentage of supported remote operations completed successfully without physical intervention.</li>
+    <li><strong>Maintenance response time:</strong> Time taken to respond to confirmed device or communication faults.</li>
+    <li><strong>Work-order completion rate:</strong> Percentage of AMI-related work orders completed within the defined service target.</li>
+</ul>
+
+<p>
+These indicators help utilities understand whether AMI is changing how work is performed.
+</p>
+
+<p>
+For example, a reduction in manual meter-reading activities may demonstrate one direct operational benefit. However, the utility should also examine whether the resulting workload has shifted to exception handling, device maintenance or communication troubleshooting.
+</p>
+
+<p>
+The objective is not simply to reduce one activity while creating additional work elsewhere.
+</p>
+
+<p><strong>Key consideration:</strong> Compare post-deployment performance against a pre-deployment baseline. Without a baseline, it is difficult to determine whether AMI has genuinely improved operational efficiency.</p>
+
+<h2>6. Customer Service and Billing KPIs</h2>
+
+<p>
+AMI can also influence customer-facing processes.
+</p>
+
+<p>
+More frequent and accessible consumption information may support improved billing processes, consumption visibility and investigation of customer enquiries.
+</p>
+
+<p>
+However, the relationship between AMI and customer service should be measured carefully. Not every billing complaint is caused by metering, and not every customer-service improvement can be attributed directly to AMI.
+</p>
+
+<p>Useful indicators include:</p>
+
+<ul>
+    <li><strong>Estimated billing reduction:</strong> Reduction in bills generated using estimated rather than actual readings.</li>
+    <li><strong>Billing-related complaint rate:</strong> Number of metering or consumption-related complaints relative to the customer base.</li>
+    <li><strong>Billing data availability:</strong> Percentage of required metering records available to the billing process within the defined billing cycle.</li>
+    <li><strong>Customer enquiry resolution time:</strong> Time required to resolve relevant metering and consumption enquiries.</li>
+    <li><strong>Consumption information availability:</strong> Percentage of eligible customers able to access intended consumption information through supported channels.</li>
+    <li><strong>Meter investigation resolution rate:</strong> Percentage of metering-related investigations resolved within the defined service period.</li>
+</ul>
+
+<p>
+For water utilities, more frequent consumption information may also help identify unusual usage patterns that warrant further investigation.
+</p>
+
+<p>
+However, an abnormal consumption alert should not automatically be treated as confirmation of a leak. It may require additional validation and follow-up by the relevant operational team.
+</p>
+
+<p><strong>Key consideration:</strong> Select customer service KPIs that can be meaningfully linked to AMI capabilities. Establish clear definitions for relevant complaints, billing exceptions and investigation outcomes.</p>
+
+<h2>7. Business Value and Return on Investment KPIs</h2>
+
+<p>
+Technical performance and operational efficiency are important, but management ultimately needs to understand whether the AMI programme is delivering value relative to its investment.
+</p>
+
+<p>
+This requires moving beyond installation quantities and communication success rates. Business value indicators should be linked to the original objectives of the AMI programme.
+</p>
+
+<p>Depending on the utility's priorities, useful indicators may include:</p>
+
+<ul>
+    <li><strong>Cost per active meter:</strong> Total relevant deployment and operating expenditure divided by the number of active meters, using a clearly defined cost scope.</li>
+    <li><strong>Operating cost reduction:</strong> Measured reduction in targeted operating expenses compared with the established baseline.</li>
+    <li><strong>Manual reading cost savings:</strong> Reduction in expenditure associated with manual meter-reading activities.</li>
+    <li><strong>Billing efficiency improvement:</strong> Measurable improvements in billing data availability and related processing activities.</li>
+    <li><strong>Revenue protection contribution:</strong> Value associated with verified improvements in metering accuracy, consumption visibility or identified billing exceptions.</li>
+    <li><strong>Maintenance cost trend:</strong> Changes in maintenance expenditure associated with deployed AMI devices and infrastructure.</li>
+    <li><strong>Realized benefits against business case:</strong> Actual measured benefits compared with those projected during project approval.</li>
+</ul>
+
+<p>
+It is important to distinguish between financial benefits that have been realized and potential benefits that have only been identified.
+</p>
+
+<p>
+For example, an AMI system may identify abnormal consumption patterns, but financial value should not be recognized simply because alerts were generated. The utility needs to establish whether alerts led to verified investigations, corrective action and measurable outcomes.
+</p>
+
+<p>
+Similarly, improvements in water-loss management may involve several initiatives beyond AMI, including network repairs, pressure management and operational changes.
+</p>
+
+<p><strong>Key consideration:</strong> Define the financial and operational assumptions behind the business case, then track actual results throughout the AMI lifecycle. This makes it easier to distinguish expected benefits from benefits that have genuinely been achieved.</p>
+
+<h2>8. How to Build a Practical AMI KPI Framework</h2>
+
+<p>
+Having a long list of possible KPIs does not mean a utility should monitor every indicator from the beginning. Too many measurements can create reporting complexity without improving decision-making.
+</p>
+
+<p>
+A practical KPI framework should be designed around the deployment's objectives, operating model and available data.
+</p>
+
+<p><strong>1. Establish clear KPI definitions</strong><br>
+Define what each KPI measures, how it is calculated, its reporting frequency and the systems providing the data. For example, communication success rate should specify whether it measures individual transmission attempts or successful scheduled readings.</p>
+
+<p><strong>2. Define the measurement scope</strong><br>
+Specify whether the KPI applies to all deployed meters, commissioned meters, active devices or a particular deployment area.</p>
+
+<p><strong>3. Establish baselines and targets</strong><br>
+Record the existing operational position before deployment wherever possible. Targets should reflect contractual requirements, technical capabilities, operating conditions and business objectives.</p>
+
+<p><strong>4. Separate leading and lagging indicators</strong><br>
+Leading indicators provide early warning of potential problems, such as rising communication retries or increasing battery alerts. Lagging indicators show their consequences, such as device replacement costs, missed readings or increased field visits.</p>
+
+<p><strong>5. Assign ownership</strong><br>
+Every KPI should have an accountable owner. Communication performance may involve the network provider and AMI operations team, while data quality may involve HES, MDMS and utility application teams.</p>
+
+<p><strong>6. Review trends, not just individual results</strong><br>
+A monthly average may hide recurring problems in a particular location, meter model or communication network. Segment performance where appropriate.</p>
+
+<p><strong>7. Connect KPIs to operational action</strong><br>
+A KPI dashboard should help teams decide what to investigate, prioritize or improve. If a metric repeatedly identifies a problem but does not trigger a defined response, its operational value is limited.</p>
+
+<h2>9. Avoiding Common AMI KPI Measurement Mistakes</h2>
+
+<p>
+Even a well-designed KPI framework can produce misleading conclusions if measurements are not interpreted correctly.
+</p>
+
+<p><strong>Using installation progress as the main measure of success</strong><br>
+Physical installation is only one stage. Commissioning, communication, data availability and operational acceptance must also be considered.</p>
+
+<p><strong>Combining different failure categories</strong><br>
+A missing reading could originate from the meter, communication network, HES, MDMS or downstream integration. Classifying all missing readings as communication failures makes root-cause analysis difficult.</p>
+
+<p><strong>Reporting averages without identifying exceptions</strong><br>
+An overall communication success rate may look healthy while certain deployment areas experience persistent problems. Segmenting the data helps expose these differences.</p>
+
+<p><strong>Setting targets without considering operating conditions</strong><br>
+Urban high-rise environments, rural areas and locations with difficult radio propagation characteristics may have different communication requirements. Targets should reflect defined service expectations and deployment conditions.</p>
+
+<p><strong>Confusing technical performance with business value</strong><br>
+A high reading success rate demonstrates an aspect of technical performance. It does not automatically demonstrate reduced operating costs, improved customer service or better water-loss management.</p>
+
+<p><strong>Changing KPI definitions during deployment</strong><br>
+If measurement methods or reporting windows change without documentation, comparisons between project phases become unreliable. Maintain consistent definitions and document changes to measurement methodology.</p>
+
+<h2>Conclusion: Measure What Matters Across the AMI Lifecycle</h2>
+
+<p>
+AMI deployment involves more than installing connected meters and establishing communication infrastructure.
+</p>
+
+<p>
+Utilities need to understand whether the system is being deployed correctly, whether devices communicate reliably, whether data is accurate and available, and whether the resulting information improves operational processes.
+</p>
+
+<p>
+A balanced KPI framework should therefore cover deployment, communication, data quality, device health, operational efficiency, customer service and business value.
+</p>
+
+<p>
+Not every utility needs to monitor every possible indicator at the same level of detail. The appropriate KPIs depend on the programme's objectives, technical architecture, deployment environment and operating model.
+</p>
+
+<p>
+The most important principle is to ensure that every KPI has a clear definition, an accountable owner and a purpose.
+</p>
+
+<p>
+Technical indicators help identify whether the AMI infrastructure is functioning as intended. Operational and business indicators help determine whether that infrastructure is delivering meaningful improvements.
+</p>
+
+<p>
+Ultimately, a successful AMI programme should not be measured only by the number of meters installed or readings collected. It should be measured by the reliability of the system, the usefulness of its data and the measurable value it creates for the utility.
+</p>
+
+<h2>Continue Reading on Medium</h2>
+
+<p>
+Read the full article for a deeper discussion of the KPI categories, measurement definitions and practical considerations utilities should use when evaluating AMI deployment performance and business value.
+</p>
+
+<a href="https://medium.com/@smartinfra.insights/ami-deployment-kpis-every-utility-should-track-552a0dbaaae8"
+   target="_blank" rel="noopener noreferrer">
+    Read the Full Article on Medium →
+</a>
 
         </article>
 
     </main>
 
-  
-
-<footer>
-
+<footer>  
+          
 <p>© 2026 Vincent Wong. All rights reserved.</p>
 
-<p style="font-style: italic; text-align: justify; color: #555;">
-The personal engineering insights shared here represent aspirational industry best practices and do not reflect the active bidding strategies or commercial policies of any current or past employer. Read the full <a href="/about/#disclaimer" style="text-decoration: underline; color: #0066cc; font-weight: bold;">Strategic Disclaimer</a>.
+<p>
+The personal engineering insights shared here represent aspirational industry best practices and do not reflect the active bidding strategies or commercial policies of any current or past employer. Read the full
+<a href="/strategic-disclaimer.html">Strategic Disclaimer</a>.
 </p>
 
-<p>
-Smart Metering | AMI | Smart Water | Utility IoT | NB-IoT
-</p>
+<p>Smart Metering | AMI | Smart Water | Utility IoT | NB-IoT</p>
+
 <p>
 <a href="/">Home</a> |
 <a href="/about/">About</a> |
