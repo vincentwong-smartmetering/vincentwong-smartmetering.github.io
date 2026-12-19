@@ -140,7 +140,10 @@
     </image:image>
     <image:image>
       <image:loc>https://vincentwong-smartmetering.github.io/publications/images/building-a-utility-data-strategy-turning-information-into-better-decisions.jpg</image:loc>
-    </image:image>    
+    </image:image>
+    <image:image>
+      <image:loc>https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg</image:loc>
+    </image:image>  
   </url>
   <url>
     <loc>https://vincentwong-smartmetering.github.io/publications/amr-vs-ami.html</loc>
@@ -344,6 +347,12 @@
     <loc>https://vincentwong-smartmetering.github.io/publications/building-a-utility-data-strategy-turning-information-into-better-decisions.html</loc>
     <image:image>
       <image:loc>https://vincentwong-smartmetering.github.io/publications/images/building-a-utility-data-strategy-turning-information-into-better-decisions.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vincentwong-smartmetering.github.io/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html</loc>
+    <image:image>
+      <image:loc>https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg</image:loc>
     </image:image>
   </url>
   <url>
