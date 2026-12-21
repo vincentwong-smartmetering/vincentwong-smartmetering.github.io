@@ -5,40 +5,43 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier | Vincent Wong</title>
 
-<meta name="description" content="Explore ten important lessons from large-scale AMI deployments, covering pilot-to-scale challenges, installation, communication performance, data quality, system integration, battery life, field operations and lifecycle costs.">
-<meta name="keywords" content="Smart Metering, AMI Deployment, Large-Scale AMI, Smart Water Meters, Utility Operations, AMI Scalability, Data Quality, System Integration, Total Cost of Ownership">
-<meta name="author" content="Vincent Wong">
-<link rel="canonical" href="https://vincentwong-smartmetering.github.io/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html">
+<title>The Future of Smart Metering: Trends That Will Shape the Next Decade | Vincent Wong</title>
+<meta name="description" content="Explore how AI, connectivity, interoperability, battery technology and data intelligence will shape the next decade of smart metering and utility operations.">
+<meta name="author" content="Vincent Wong Yew Hon">
+<meta name="keywords" content="future of smart metering, smart water metering, AMI, artificial intelligence, IoT connectivity, LPWAN, utility digital transformation">
+<link rel="canonical" href="https://vincentwong-smartmetering.github.io/publications/the-future-of-smart-metering.html">
+
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
-<meta property="og:description" content="What utilities learn when AMI moves beyond pilot projects: the operational, technical and commercial realities of scaling successfully.">
-<meta property="og:url" content="https://vincentwong-smartmetering.github.io/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html">
+<meta property="og:title" content="The Future of Smart Metering: Trends That Will Shape the Next Decade">
+<meta property="og:description" content="How AI, connectivity, interoperability, battery technology and data intelligence will reshape smart metering and utility operations through 2036.">
+<meta property="og:url" content="https://vincentwong-smartmetering.github.io/publications/the-future-of-smart-metering.html">
 <meta property="og:site_name" content="Vincent Wong Smart Metering">
-<meta property="og:image" content="https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg">
-<meta property="og:image:alt" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
+<meta property="og:image" content="https://vincentwong-smartmetering.github.io/publications/images/the-future-of-smart-metering.jpg">
+<meta property="og:image:alt" content="The Future of Smart Metering: From Connected Meters to Better Utility Decisions">
 <meta property="og:locale" content="en_US">
 <meta property="article:author" content="Vincent Wong Yew Hon">
-<meta property="article:published_time" content="2026-12-10">
-<meta property="article:modified_time" content="2026-12-10">
-<meta property="article:section" content="AMI Deployment &amp; Operations">
+<meta property="article:published_time" content="2026-12-17">
+<meta property="article:modified_time" content="2026-12-17">
+<meta property="article:section" content="Utility Strategy, ROI &amp; Security">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
-<meta name="twitter:description" content="Practical lessons from scaling AMI deployments, covering installation, connectivity, data quality, integration, operational readiness and long-term performance.">
-<meta name="twitter:image" content="https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg">
-<meta name="twitter:image:alt" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
+<meta name="twitter:title" content="The Future of Smart Metering: Trends That Will Shape the Next Decade">
+<meta name="twitter:description" content="Practical perspectives on the technologies and industry developments that will shape smart metering and utility operations over the next decade.">
+<meta name="twitter:image" content="https://vincentwong-smartmetering.github.io/publications/images/the-future-of-smart-metering.jpg">
+<meta name="twitter:image:alt" content="The Future of Smart Metering: From Connected Meters to Better Utility Decisions">
+
+
 
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier",
-  "description": "What utilities learn when AMI moves beyond pilot projects: the operational, technical and commercial realities of scaling successfully.",
-  "image": "https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg",
+  "headline": "The Future of Smart Metering: Trends That Will Shape the Next Decade",
+  "description": "How AI, connectivity, interoperability, battery technology and data intelligence will reshape smart metering and utility operations through 2036.",
+  "image": "https://vincentwong-smartmetering.github.io/publications/images/the-future-of-smart-metering.jpg",
   "author": {
     "@type": "Person",
     "name": "Vincent Wong Yew Hon",
@@ -48,13 +51,13 @@
     "@type": "Person",
     "name": "Vincent Wong Yew Hon"
   },
-  "datePublished": "2026-12-10",
-  "dateModified": "2026-12-10",
+  "datePublished": "2026-12-17",
+  "dateModified": "2026-12-17",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://vincentwong-smartmetering.github.io/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html"
+    "@id": "https://vincentwong-smartmetering.github.io/publications/the-future-of-smart-metering.html"
   },
-  "sameAs": "https://medium.com/@smartinfra.insights/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier-f67e169fd64f"
+  "sameAs": "https://medium.com/@smartinfra.insights/the-future-of-smart-metering-trends-that-will-shape-the-next-decade-b5ef7cd90242"
 }
 </script>
 
@@ -129,171 +132,150 @@
 
 
 
+
 <article>
 
-    <header class="article-header">
-
-        
-<h1>Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier</h1>
+<h1>The Future of Smart Metering: Trends That Will Shape the Next Decade</h1>
 
 <p class="subtitle">
-What utilities learn when AMI moves beyond pilot projects: the operational, technical and commercial realities of scaling successfully.
+How AI, connectivity, interoperability, battery technology and data intelligence will reshape smart metering and utility operations through 2036.
 </p>
 
 <div class="article-hero">
-  <img src="/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg"
-  alt="Large-scale smart water metering deployment illustrating field installation, connected meters, AMI communications and utility operations"
+  <img src="/publications/images/the-future-of-smart-metering.jpg"
+  alt="The future of smart metering connecting intelligent meters, AMI data platforms, analytics and utility operations"
   loading="eager">
 </div>
 
-<p class="article-meta">By Vincent Wong Yew Hon · 10 December 2026</p>
+<p class="article-meta">By Vincent Wong Yew Hon · 17 December 2026</p>
 
+<div class="article-content">
 
-    </header>
+<p>The smart metering industry is entering a new phase. Over the past decade, much of the attention has focused on connecting meters, selecting communication technologies and building the infrastructure required to collect consumption data remotely.</p>
 
-    <div class="article-content">
+<p>These developments have established the foundation for modern Advanced Metering Infrastructure (AMI). However, as deployments mature, utilities are increasingly looking beyond remote meter reading towards data intelligence, interoperability, device longevity, operational automation and integration with wider utility management systems.</p>
 
-        <h2>Introduction</h2>
+<p>For water utilities, smart metering has the potential to become more than a remote-reading solution. It can support demand management, non-revenue water initiatives, customer engagement, network monitoring and more informed operational decisions.</p>
 
-        <p>
-            Moving from a successful Advanced Metering Infrastructure (AMI) pilot to a sustainable large-scale deployment involves much more than installing smart meters and establishing communication networks.
-        </p>
+<p>The next decade will be shaped by several important developments.</p>
 
-        <p>
-            As deployment expands across different geographical areas and operating environments, utilities encounter challenges involving installation consistency, communication performance, data quality, system integration, battery life, field operations and long-term costs.
-        </p>
+<h2>1. From Remote Meter Reading to Intelligent Utility Operations</h2>
 
-        <p>
-            A pilot can demonstrate that the technology works. Scaling requires the entire solution — including devices, networks, software platforms, operational processes and people — to perform consistently in real utility environments.
-        </p>
+<p>Smart metering will increasingly move from collecting consumption readings towards using data as an operational resource. Utilities will seek to identify unusual consumption, possible leakage, demand patterns and issues requiring field investigation.</p>
 
-        <p>
-            The following ten lessons highlight important considerations for utilities planning or managing large-scale AMI programmes.
-        </p>
+<p>The value will come from turning information into meaningful actions rather than simply displaying readings and generating alerts.</p>
 
-        <h2>Ten Lessons from Large-Scale AMI Deployments</h2>
+<h2>2. Artificial Intelligence Will Become More Practical and Application-Specific</h2>
 
-        <h3>1. A Successful Pilot Does Not Guarantee Successful Scaling</h3>
+<p>AI will support applications such as anomaly detection, leakage identification, demand forecasting, network analysis and maintenance prioritisation.</p>
 
-        <p>
-            Pilot projects validate technical feasibility, but they may not represent the geographical diversity, installation conditions, network variability and operational workload encountered at scale. Representative field trials and phased deployment strategies help utilities identify these challenges before wider implementation.
-        </p>
+<p>However, useful AI depends on reliable data, operational context and appropriate interpretation. An unusual consumption pattern may indicate a possible problem, but it does not automatically establish its cause. Utilities must focus on actionable insights rather than adopting AI for its own sake.</p>
 
-        <h3>2. Installation Is Part of the Product and System Design</h3>
+<h2>3. Communication Technologies Will Become More Diverse and Flexible</h2>
 
-        <p>
-            Meter chamber conditions, physical obstructions, antenna positioning, accessibility and installation practices can influence communication performance and maintenance requirements. Installation conditions should therefore be considered during product selection, system design and deployment planning.
-        </p>
+<p>There is unlikely to be one communication technology suitable for every deployment. NB-IoT, LTE Cat 1 bis, LoRaWAN, Wireless M-Bus, sub-GHz RF and hybrid architectures will continue to serve different operating environments.</p>
 
-        <h3>3. Communication Performance Must Be Evaluated Across the Entire Network</h3>
+<p>Technology selection should consider actual coverage, installation conditions, network availability, operating costs and long-term support rather than headline specifications alone.</p>
 
-        <p>
-            Selecting NB-IoT, LTE-based technologies, LoRaWAN or Wireless M-Bus is only one part of the decision. Actual performance depends on coverage, antenna design, reporting configuration, network conditions, retry behaviour and backend availability. End-to-end communication performance must be validated under representative field conditions.
-        </p>
+<h2>4. Interoperability Will Become a More Important Procurement Requirement</h2>
 
-        <h3>4. Data Quality Matters More Than the Number of Connected Meters</h3>
+<p>AMI ecosystems involve meters, communication networks, Head-End Systems, Meter Data Management Systems, billing platforms and operational applications.</p>
 
-        <p>
-            Connected devices do not automatically produce useful information. Reading completeness, accuracy, timeliness, consistency, integrity and usability determine whether AMI data can support billing, customer service and operational decisions.
-        </p>
+<p>Open interfaces, standardised data exchange, clearly defined integration responsibilities and end-to-end interoperability testing will become increasingly important. Compliance with a communication standard does not automatically guarantee interoperability between different implementations.</p>
 
-        <h3>5. System Integration Should Be Planned Early</h3>
+<h2>5. Battery Technology and Power Management Will Remain Critical</h2>
 
-        <p>
-            AMI involves meters, communication networks, head-end systems, meter data management, billing, customer information and other utility platforms. End-to-end integration, data mapping and exception handling should be validated before deployment reaches significant scale.
-        </p>
+<p>Long operating life will remain a fundamental requirement for battery-powered smart water meters, particularly when devices are installed in underground chambers or difficult-to-access locations.</p>
 
-        <h3>6. Battery Life Is an Operational Commitment, Not Just a Product Specification</h3>
+<p>Future improvements will involve battery chemistry, lower-power electronics, communication scheduling, firmware optimisation and more realistic battery-life estimation. Long battery life must be engineered across the complete device rather than achieved through battery capacity alone.</p>
 
-        <p>
-            Battery performance depends on the complete operating profile, including measurement frequency, communication activity, signal conditions, firmware efficiency, retries and environmental factors. Long-life expectations should be supported by documented energy budgets and representative validation.
-        </p>
+<h2>6. Edge Intelligence Will Complement Cloud-Based Analytics</h2>
 
-        <h3>7. Field Operations Need to Be Designed Before Deployment Begins</h3>
+<p>Selected processing functions may increasingly take place closer to the meter or communication device. Local event detection, data buffering, filtering and device diagnostics can complement centralised analytics.</p>
 
-        <p>
-            Device monitoring, commissioning, communication exceptions, maintenance, configuration management, replacement strategies and vendor responsibilities need to be established before large-scale deployment creates a continuous operational workload.
-        </p>
+<p>The right balance between edge and cloud processing will depend on energy consumption, communication costs, processing capability and system complexity.</p>
 
-        <h3>8. Deployment KPIs Must Reflect Real Operational Performance</h3>
+<h2>7. Cybersecurity and Device Lifecycle Management Will Receive Greater Attention</h2>
 
-        <p>
-            Installation progress and connected-device counts are not sufficient. Utilities should also monitor reading success, data completeness, device health, integration performance, fault resolution, maintenance workload and measurable business outcomes.
-        </p>
+<p>Connected meters must be provisioned, monitored, maintained and eventually decommissioned securely. Device identity, authentication, protected communications, firmware updates, credential management and vulnerability response should be considered throughout the product lifecycle.</p>
 
-        <h3>9. Change Management Is as Important as Technology Implementation</h3>
+<p>Security cannot be treated as a one-time certification exercise, especially when devices may remain in the field for ten years or longer.</p>
 
-        <p>
-            AMI changes responsibilities and workflows across engineering, IT, billing, customer service, procurement and field operations. Training, operational ownership and user involvement are essential to achieving the intended benefits.
-        </p>
+<h2>8. Digital Twins and Network-Level Visibility Will Expand</h2>
 
-        <h3>10. Total Cost of Ownership Extends Beyond Initial Procurement</h3>
+<p>Combining meter consumption data with district metered area information, pressure sensors, pumps and network models can provide utilities with a more complete understanding of distribution performance.</p>
 
-        <p>
-            Connectivity, software platforms, integration, deployment, maintenance, device replacement, cybersecurity and organisational changes all contribute to lifecycle costs. Procurement decisions should consider sustainable operational value rather than simply comparing initial meter prices.
-        </p>
+<p>However, useful digital twins depend on accurate asset information, reliable data integration and regularly maintained models. Building reliable data foundations should come before introducing increasingly sophisticated representations.</p>
 
-        <h2>A Practical Framework Before Scaling AMI</h2>
+<h2>9. Customer Engagement Will Become More Data-Driven</h2>
 
-        <p>
-            Before moving from pilot deployment to large-scale implementation, utilities should assess readiness across nine areas:
-        </p>
+<p>More frequent consumption information can help customers understand their usage, identify unusual patterns and respond to possible leakage. Dashboards, historical comparisons and timely notifications may become increasingly common.</p>
 
-        <ul>
-            <li><strong>Technology readiness:</strong> Has the solution been validated under representative field conditions?</li>
-            <li><strong>Installation readiness:</strong> Can installation and commissioning be repeated consistently?</li>
-            <li><strong>Communication readiness:</strong> Are coverage, recovery and network performance understood?</li>
-            <li><strong>Data readiness:</strong> Are readings complete, accurate and suitable for operational use?</li>
-            <li><strong>Integration readiness:</strong> Have end-to-end interfaces and workflows been validated?</li>
-            <li><strong>Product lifecycle readiness:</strong> Are battery life, reliability, maintainability and support understood?</li>
-            <li><strong>Operational readiness:</strong> Are monitoring, maintenance and escalation responsibilities established?</li>
-            <li><strong>Organisational readiness:</strong> Have affected departments been involved and trained?</li>
-            <li><strong>Commercial readiness:</strong> Are lifecycle costs, vendor support and long-term arrangements sustainable?</li>
-        </ul>
+<p>The objective should be to make information understandable, relevant and useful, while avoiding unnecessary alerts or assuming that every unusual pattern represents a confirmed leak.</p>
 
-        <h2>Conclusion: Build for Operations, Not Just Deployment</h2>
+<h2>10. Sustainability and Total Cost of Ownership Will Influence Future Designs</h2>
 
-        <p>
-            Large-scale AMI is a long-term utility transformation programme supported by connected devices, communication networks, software platforms and operational processes.
-        </p>
+<p>Smart meters are long-life field assets. Product longevity, energy consumption, responsible battery disposal, component availability, repairability and maintenance requirements will influence future product development.</p>
 
-        <p>
-            The success of an AMI programme should not be measured only by the number of meters installed or devices connected. It should be measured by whether the utility can consistently obtain reliable information, manage its infrastructure effectively, improve operational processes and sustain the benefits throughout the system lifecycle.
-        </p>
+<p>Utilities must also consider the wider AMI operating costs, including connectivity, software licensing, integration, maintenance, battery replacement and technology upgrades. Initial equipment price alone does not determine total cost of ownership.</p>
 
-        <p>
-            A successful pilot proves that the technology can work. A successful large-scale AMI deployment proves that the utility can operate and sustain it.
-        </p>
+<h2>11. Engineering and Product Development Will Need to Become More Systems-Oriented</h2>
 
-    </div>
+<p>Future smart metering products must operate within a wider technical and operational environment. Hardware, firmware, communication performance, battery life, cybersecurity, interoperability, manufacturing, installation and long-term support must be considered together.</p>
 
-    <div class="medium-cta">
-        <h2>Continue Reading on Medium</h2>
-        <p>
-            Read the full article for a deeper discussion of ten lessons from large-scale AMI deployments, including practical considerations for installation, communication performance, data quality, system integration, battery life, operational readiness and total cost of ownership.
-        </p>
-        <a href="https://medium.com/@smartinfra.insights/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier-f67e169fd64f" target="_blank" rel="noopener noreferrer">Read the Full Article on Medium →</a>
-    </div>
+<p>This requires closer collaboration across engineering, testing, manufacturing, network providers and utility stakeholders. Validation must extend beyond laboratory testing to include representative field conditions and long-term reliability.</p>
 
-    <section class="related-articles">
-        <h2>Related Smart Metering Topics</h2>
-        <ul>
-            <li>
-                <a href="/publications/ami-deployment-kpis-every-utility-should-track.html">AMI Deployment KPIs Every Utility Should Track</a>
-                – Understand the performance indicators utilities should monitor across deployment, communication, data quality, device health and operational performance.
-            </li>
-            <li>
-                <a href="/publications/digital-transformation-lessons-from-utility-ami-projects.html">Digital Transformation Lessons from Utility AMI Projects</a>
-                – Explore the organisational, operational and technology challenges behind successful utility transformation.
-            </li>
-            <li>
-                <a href="/publications/building-a-utility-data-strategy-turning-information-into-better-decisions.html">Building a Utility Data Strategy: Turning Information into Better Decisions</a>
-                – Examine how utilities can turn smart metering and operational data into more effective decisions.
-            </li>
-        </ul>
-    </section>
+<h2>12. The Utility Business Model Will Evolve Beyond Meter Procurement</h2>
+
+<p>Utilities may increasingly evaluate integrated services such as managed connectivity, cloud-based platforms, remote device management, analytics and long-term maintenance.</p>
+
+<p>However, outsourcing does not remove the need for strong utility governance. Data ownership, system architecture, cybersecurity, service levels, supplier accountability and exit arrangements must remain clearly defined.</p>
+
+<h2>What Utilities Should Start Preparing for Today</h2>
+
+<p>Utilities do not need to wait for the next generation of technology before preparing. Several practical priorities can strengthen readiness:</p>
+
+<ul>
+  <li>Improve data completeness, accuracy, consistency and accessibility.</li>
+  <li>Build flexible system architectures and avoid unnecessary proprietary dependencies.</li>
+  <li>Evaluate communication technologies under representative field conditions.</li>
+  <li>Design for the complete device lifecycle, including battery performance, security and maintenance.</li>
+  <li>Develop operational capabilities across field teams, IT and customer service.</li>
+  <li>Connect technology investments to measurable operational and business outcomes.</li>
+  <li>Establish long-term commercial governance and supplier accountability.</li>
+</ul>
+
+<h2>Conclusion: The Future Is About Operational Value, Not Just More Connected Meters</h2>
+
+<p>The next decade of smart metering will bring advances in artificial intelligence, communication technologies, edge processing, cybersecurity, digital twins and connected utility platforms.</p>
+
+<p>However, technology adoption alone will not determine success. A highly connected meter population does not automatically translate into better utility performance.</p>
+
+<p>The real value comes from reliable devices, useful data, interoperable systems, effective operations and the ability to act on the information collected.</p>
+
+<p>For water utilities, smart metering can become part of a broader digital infrastructure supporting consumption management, customer engagement, leakage investigation and more informed network operations.</p>
+
+<p>The future of smart metering will not be defined by how many meters a utility can connect. It will be defined by how effectively it turns connected infrastructure into better operational decisions and measurable outcomes.</p>
+
+</div>
+
+<div class="medium-cta">
+<h2>Continue Reading on Medium</h2>
+<p>Read the full article for a deeper discussion of the twelve trends shaping the future of smart metering, including AI applications, communication technologies, interoperability, battery performance, edge intelligence, cybersecurity, digital twins, sustainability and the changing utility business model.</p>
+<a href="https://medium.com/@smartinfra.insights/the-future-of-smart-metering-trends-that-will-shape-the-next-decade-b5ef7cd90242" target="_blank" rel="noopener noreferrer">Read the Full Article on Medium →</a>
+</div>
+
+<section class="related-articles">
+<h2>Related Smart Metering Topics</h2>
+<ul>
+<li><a href="/publications/ami-deployment-kpis-every-utility-should-track.html">AMI Deployment KPIs Every Utility Should Track</a></li>
+<li><a href="/publications/digital-transformation-lessons-from-utility-ami-projects.html">Digital Transformation Lessons from Utility AMI Projects</a></li>
+<li><a href="/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html">Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier</a></li>
+</ul>
+</section>
 
 </article>
+
 
 
 
