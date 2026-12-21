@@ -356,6 +356,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://vincentwong-smartmetering.github.io/publications/the-future-of-smart-metering.html</loc>
+    <image:image>
+      <image:loc>https://vincentwong-smartmetering.github.io/publications/images/the-future-of-smart-metering.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://vincentwong-smartmetering.github.io/publications/why-ami-systems-fail.html</loc>
     <image:image>
       <image:loc>https://vincentwong-smartmetering.github.io/publications/images/why-ami-systems-fail.jpg</image:loc>
