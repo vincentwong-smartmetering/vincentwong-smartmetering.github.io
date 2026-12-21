@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier | Vincent Wong</title>
+
+<meta name="description" content="Explore ten important lessons from large-scale AMI deployments, covering pilot-to-scale challenges, installation, communication performance, data quality, system integration, battery life, field operations and lifecycle costs.">
+<meta name="keywords" content="Smart Metering, AMI Deployment, Large-Scale AMI, Smart Water Meters, Utility Operations, AMI Scalability, Data Quality, System Integration, Total Cost of Ownership">
+<meta name="author" content="Vincent Wong">
+<link rel="canonical" href="https://vincentwong-smartmetering.github.io/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html">
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
+<meta property="og:description" content="What utilities learn when AMI moves beyond pilot projects: the operational, technical and commercial realities of scaling successfully.">
+<meta property="og:url" content="https://vincentwong-smartmetering.github.io/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html">
+<meta property="og:site_name" content="Vincent Wong Smart Metering">
+<meta property="og:image" content="https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg">
+<meta property="og:image:alt" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
+<meta property="og:locale" content="en_US">
+<meta property="article:author" content="Vincent Wong Yew Hon">
+<meta property="article:published_time" content="2026-12-10">
+<meta property="article:modified_time" content="2026-12-10">
+<meta property="article:section" content="AMI Deployment &amp; Operations">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
+<meta name="twitter:description" content="Practical lessons from scaling AMI deployments, covering installation, connectivity, data quality, integration, operational readiness and long-term performance.">
+<meta name="twitter:image" content="https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg">
+<meta name="twitter:image:alt" content="Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier",
+  "description": "What utilities learn when AMI moves beyond pilot projects: the operational, technical and commercial realities of scaling successfully.",
+  "image": "https://vincentwong-smartmetering.github.io/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Vincent Wong Yew Hon",
+    "url": "https://vincentwong-smartmetering.github.io/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Vincent Wong Yew Hon"
+  },
+  "datePublished": "2026-12-10",
+  "dateModified": "2026-12-10",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://vincentwong-smartmetering.github.io/publications/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.html"
+  },
+  "sameAs": "https://medium.com/@smartinfra.insights/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier-f67e169fd64f"
+}
+</script>
+
+<link rel="stylesheet" href="/assets/css/style.css">
+
+<style>
+
+/* Fixes the main hero image scaling on mobile devices */
+.article-hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.article-category {
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #0066cc; 
+    margin-bottom: 8px;
+}
+
+.article-meta {
+    font-size: 0.95rem;         /* Slightly smaller than body text */
+    color: #64748b;             /* Subdued gray to sit quietly in the background */
+    margin-top: 0;
+    margin-bottom: 28px;        /* Creates clean space before the hero image starts */
+}
+
+.article-subtitle {
+    font-size: 1.25rem;         /* Visually larger than body text */
+    font-weight: 400;           /* Lighter weight to contrast with the bold H1 */
+    color: #4a5568;             /* Soft charcoal slate color (easier on eyes) */
+    line-height: 1.5;           /* Relaxed spacing for high readability */
+    margin-top: 0;              
+    margin-bottom: 24px;        /* Pushes metadata neatly down */
+}
+
+.article-header h1 {
+    font-size: 2.2rem;          /* Pronounced, high-contrast size */
+    font-weight: 800;           /* Clean, bold appearance */
+    color: #002244;             /* Premium, deep corporate blue */
+    line-height: 1.25;          /* Gives text breathing room when it wraps */
+    margin-top: 8px;            /* Tight gap beneath the category kicker */
+    margin-bottom: 12px;        /* Controlled space above the subtitle */
+    letter-spacing: -0.02em;    /* Slightly tighter tracking for a modern feel */
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 id="top">Publications</h1>
+
+<nav>
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/whitepapers/">Whitepapers</a>
+    <a href="/publications/">Smart Metering & AMI</a>
+    <a href="/product-engineering/">Product Engineering</a>
+    <a href="/patents/">Patents</a>
+    <a href="/speaking/">Speaking</a>
+    <a href="/recognition/">Recognition</a>
+</nav>
+
+<hr style="border: 0; border-top: 1px solid #eee; margin-bottom: 25px;">
+    
+
+<main class="container">
+
+
+
+<article>
+
+    <header class="article-header">
+
+        
+<h1>Lessons from Large-Scale AMI Deployments: What Utilities Wish They Knew Earlier</h1>
+
+<p class="subtitle">
+What utilities learn when AMI moves beyond pilot projects: the operational, technical and commercial realities of scaling successfully.
+</p>
+
+<div class="article-hero">
+  <img src="/publications/images/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier.jpg"
+  alt="Large-scale smart water metering deployment illustrating field installation, connected meters, AMI communications and utility operations"
+  loading="eager">
+</div>
+
+<p class="article-meta">By Vincent Wong Yew Hon · 10 December 2026</p>
+
+
+    </header>
+
+    <div class="article-content">
+
+        <h2>Introduction</h2>
+
+        <p>
+            Moving from a successful Advanced Metering Infrastructure (AMI) pilot to a sustainable large-scale deployment involves much more than installing smart meters and establishing communication networks.
+        </p>
+
+        <p>
+            As deployment expands across different geographical areas and operating environments, utilities encounter challenges involving installation consistency, communication performance, data quality, system integration, battery life, field operations and long-term costs.
+        </p>
+
+        <p>
+            A pilot can demonstrate that the technology works. Scaling requires the entire solution — including devices, networks, software platforms, operational processes and people — to perform consistently in real utility environments.
+        </p>
+
+        <p>
+            The following ten lessons highlight important considerations for utilities planning or managing large-scale AMI programmes.
+        </p>
+
+        <h2>Ten Lessons from Large-Scale AMI Deployments</h2>
+
+        <h3>1. A Successful Pilot Does Not Guarantee Successful Scaling</h3>
+
+        <p>
+            Pilot projects validate technical feasibility, but they may not represent the geographical diversity, installation conditions, network variability and operational workload encountered at scale. Representative field trials and phased deployment strategies help utilities identify these challenges before wider implementation.
+        </p>
+
+        <h3>2. Installation Is Part of the Product and System Design</h3>
+
+        <p>
+            Meter chamber conditions, physical obstructions, antenna positioning, accessibility and installation practices can influence communication performance and maintenance requirements. Installation conditions should therefore be considered during product selection, system design and deployment planning.
+        </p>
+
+        <h3>3. Communication Performance Must Be Evaluated Across the Entire Network</h3>
+
+        <p>
+            Selecting NB-IoT, LTE-based technologies, LoRaWAN or Wireless M-Bus is only one part of the decision. Actual performance depends on coverage, antenna design, reporting configuration, network conditions, retry behaviour and backend availability. End-to-end communication performance must be validated under representative field conditions.
+        </p>
+
+        <h3>4. Data Quality Matters More Than the Number of Connected Meters</h3>
+
+        <p>
+            Connected devices do not automatically produce useful information. Reading completeness, accuracy, timeliness, consistency, integrity and usability determine whether AMI data can support billing, customer service and operational decisions.
+        </p>
+
+        <h3>5. System Integration Should Be Planned Early</h3>
+
+        <p>
+            AMI involves meters, communication networks, head-end systems, meter data management, billing, customer information and other utility platforms. End-to-end integration, data mapping and exception handling should be validated before deployment reaches significant scale.
+        </p>
+
+        <h3>6. Battery Life Is an Operational Commitment, Not Just a Product Specification</h3>
+
+        <p>
+            Battery performance depends on the complete operating profile, including measurement frequency, communication activity, signal conditions, firmware efficiency, retries and environmental factors. Long-life expectations should be supported by documented energy budgets and representative validation.
+        </p>
+
+        <h3>7. Field Operations Need to Be Designed Before Deployment Begins</h3>
+
+        <p>
+            Device monitoring, commissioning, communication exceptions, maintenance, configuration management, replacement strategies and vendor responsibilities need to be established before large-scale deployment creates a continuous operational workload.
+        </p>
+
+        <h3>8. Deployment KPIs Must Reflect Real Operational Performance</h3>
+
+        <p>
+            Installation progress and connected-device counts are not sufficient. Utilities should also monitor reading success, data completeness, device health, integration performance, fault resolution, maintenance workload and measurable business outcomes.
+        </p>
+
+        <h3>9. Change Management Is as Important as Technology Implementation</h3>
+
+        <p>
+            AMI changes responsibilities and workflows across engineering, IT, billing, customer service, procurement and field operations. Training, operational ownership and user involvement are essential to achieving the intended benefits.
+        </p>
+
+        <h3>10. Total Cost of Ownership Extends Beyond Initial Procurement</h3>
+
+        <p>
+            Connectivity, software platforms, integration, deployment, maintenance, device replacement, cybersecurity and organisational changes all contribute to lifecycle costs. Procurement decisions should consider sustainable operational value rather than simply comparing initial meter prices.
+        </p>
+
+        <h2>A Practical Framework Before Scaling AMI</h2>
+
+        <p>
+            Before moving from pilot deployment to large-scale implementation, utilities should assess readiness across nine areas:
+        </p>
+
+        <ul>
+            <li><strong>Technology readiness:</strong> Has the solution been validated under representative field conditions?</li>
+            <li><strong>Installation readiness:</strong> Can installation and commissioning be repeated consistently?</li>
+            <li><strong>Communication readiness:</strong> Are coverage, recovery and network performance understood?</li>
+            <li><strong>Data readiness:</strong> Are readings complete, accurate and suitable for operational use?</li>
+            <li><strong>Integration readiness:</strong> Have end-to-end interfaces and workflows been validated?</li>
+            <li><strong>Product lifecycle readiness:</strong> Are battery life, reliability, maintainability and support understood?</li>
+            <li><strong>Operational readiness:</strong> Are monitoring, maintenance and escalation responsibilities established?</li>
+            <li><strong>Organisational readiness:</strong> Have affected departments been involved and trained?</li>
+            <li><strong>Commercial readiness:</strong> Are lifecycle costs, vendor support and long-term arrangements sustainable?</li>
+        </ul>
+
+        <h2>Conclusion: Build for Operations, Not Just Deployment</h2>
+
+        <p>
+            Large-scale AMI is a long-term utility transformation programme supported by connected devices, communication networks, software platforms and operational processes.
+        </p>
+
+        <p>
+            The success of an AMI programme should not be measured only by the number of meters installed or devices connected. It should be measured by whether the utility can consistently obtain reliable information, manage its infrastructure effectively, improve operational processes and sustain the benefits throughout the system lifecycle.
+        </p>
+
+        <p>
+            A successful pilot proves that the technology can work. A successful large-scale AMI deployment proves that the utility can operate and sustain it.
+        </p>
+
+    </div>
+
+    <div class="medium-cta">
+        <h2>Continue Reading on Medium</h2>
+        <p>
+            Read the full article for a deeper discussion of ten lessons from large-scale AMI deployments, including practical considerations for installation, communication performance, data quality, system integration, battery life, operational readiness and total cost of ownership.
+        </p>
+        <a href="https://medium.com/@smartinfra.insights/lessons-from-large-scale-ami-deployments-what-utilities-wish-they-knew-earlier-f67e169fd64f" target="_blank" rel="noopener noreferrer">Read the Full Article on Medium →</a>
+    </div>
+
+    <section class="related-articles">
+        <h2>Related Smart Metering Topics</h2>
+        <ul>
+            <li>
+                <a href="/publications/ami-deployment-kpis-every-utility-should-track.html">AMI Deployment KPIs Every Utility Should Track</a>
+                – Understand the performance indicators utilities should monitor across deployment, communication, data quality, device health and operational performance.
+            </li>
+            <li>
+                <a href="/publications/digital-transformation-lessons-from-utility-ami-projects.html">Digital Transformation Lessons from Utility AMI Projects</a>
+                – Explore the organisational, operational and technology challenges behind successful utility transformation.
+            </li>
+            <li>
+                <a href="/publications/building-a-utility-data-strategy-turning-information-into-better-decisions.html">Building a Utility Data Strategy: Turning Information into Better Decisions</a>
+                – Examine how utilities can turn smart metering and operational data into more effective decisions.
+            </li>
+        </ul>
+    </section>
+
+</article>
+
+
+
+    </main>
+
+  
+
+<footer>
+
+<p>© <span id="year">2026</span> Vincent Wong. All rights reserved.</p>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+
+<p style="font-style: italic; text-align: justify; color: #555;">
+The personal engineering insights shared here represent aspirational industry best practices and do not reflect the active bidding strategies or commercial policies of any current or past employer. Read the full <a href="/about/#disclaimer" style="text-decoration: underline; color: #0066cc; font-weight: bold;">Strategic Disclaimer</a>.
+</p>
+
+<p>
+Smart Metering | AMI | Smart Water | Utility IoT | NB-IoT
+</p>
+<p>
+<a href="/">Home</a> |
+<a href="/about/">About</a> |
+<a href="/whitepapers/">Whitepapers</a> |
+<a href="/publications/">Smart Metering & AMI</a> |
+<a href="/product-engineering/">Product Engineering</a> |
+<a href="/patents/">Patents</a> |
+<a href="/speaking/">Speaking</a> |
+<a href="/recognition/">Recognition</a> 
+</p>
+
+</footer>
+
+</body>
+</html>
