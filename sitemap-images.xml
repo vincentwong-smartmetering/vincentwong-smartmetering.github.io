@@ -374,6 +374,25 @@
     </image:image>
   </url>
   <url>
+    <loc>https://vincentwong-smartmetering.github.io/product-engineering/</loc>
+    <image:image>
+      <image:loc>https://vincentwong-smartmetering.github.io/product-engineering/images/hardware-firmware-integration.jpg</image:loc>
+    </image:image>
+	<image:image>
+      <image:loc>https://vincentwong-smartmetering.github.io/product-engineering/images/firmware-design-long-life-embedded-devices.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vincentwong-smartmetering.github.io/product-engineering/hardware-firmware-integration.html</loc>
+    <image:image>
+      <image:loc>https://vincentwong-smartmetering.github.io/product-engineering/images/hardware-firmware-integration.jpg</image:loc>
+    </image:image>
+	<loc>https://vincentwong-smartmetering.github.io/product-engineering/firmware-design-long-life-embedded-devices.html</loc>
+    <image:image>
+      <image:loc>https://vincentwong-smartmetering.github.io/product-engineering/images/firmware-design-long-life-embedded-devices.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://vincentwong-smartmetering.github.io/recognition/</loc>
     <image:image>
       <image:loc>https://vincentwong-smartmetering.github.io/recognition/smart-water-meter-milestones-collage.jpg</image:loc>
